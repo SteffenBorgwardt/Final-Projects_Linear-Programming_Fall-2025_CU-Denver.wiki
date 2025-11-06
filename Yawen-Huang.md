@@ -1,5 +1,5 @@
 ## About Me
-Hello there! My name is Yawen Huang, and I am a first-year PhD student at CU Denver. A few of my favorite things include reading novels, eating at new restaurants, and hanging out with my family. I have a two year old daughter.
+Hello there! My name is Yawen Huang, and I am a first-year PhD student at CU Denver. A few of my favorite things include reading novels, eating at new restaurants, and hanging out with my family. 
 ## Education
 Master in Business Analysis, University of Colorado Denver; Master in Statistics; B.S. in Supply Chain Management.
 ## Project Overview
