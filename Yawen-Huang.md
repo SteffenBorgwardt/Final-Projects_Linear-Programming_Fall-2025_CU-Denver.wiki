@@ -1,5 +1,3 @@
-# Yawen Huang
-From CU Denver Optimization Student Wiki
 ## About Me
 Hello there! My name is Yawen Huang, and I am a first-year PhD student at CU Denver. A few of my favorite things include reading novels, eating at new restaurants, and hanging out with my family. I have a two year old daughter.
 ## Education
