@@ -1,0 +1,17 @@
+# Sam Harris
+*From CU Denver Optimization Student Wiki*
+
+---
+
+<img src="https://github.com/user-attachments/assets/d4318a10-f0f0-4243-b6ce-fc52a34225dd" alt="Ham Harris" width="160" align="left">
+
+
+Sam Harris is a first-year PhD student at **University of Colorado Denver**. My areas of interest include **combinatorics** and **graph theory**, and specifically **flag algebras**.
+
+I completed my BA in Mathematics from Princeton University, where I focused on topological data analysis and Riemannian manifolds.  I completed my Masters in Mathematics at Montclair State University, where I wrote my Master's Thesis on [Inversion Numbers of Oriented Graphs](https://digitalcommons.montclair.edu/cgi/viewcontent.cgi?article=2527&context=etd).
+
+I'm currently working with Aidan Johnson on a project for Dr. Borgwardt's Linear Programming course.  We are looking at the Max Flow problem, including the dual Min Cut problem, its application to Menger's Theorem, and algorithms such as Ford-Fulkerson.
+
+---
+
+
