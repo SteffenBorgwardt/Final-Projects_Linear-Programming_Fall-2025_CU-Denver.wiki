@@ -1,7 +1,7 @@
 Welcome to the wiki for the Final Projects of Math 5593 - Linear-Programming in Fall 2025.
 
 Contributors were:
-INSERT NAMES AND LINKS TO YOUR PERSONAL PAGE
+* [Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Sam-Harris)
 
 
 
