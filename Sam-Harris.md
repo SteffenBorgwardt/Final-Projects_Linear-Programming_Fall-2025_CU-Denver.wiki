@@ -1,4 +1,4 @@
-# Sam Harris
+# About Me
 *From CU Denver Optimization Student Wiki*
 
 ---
