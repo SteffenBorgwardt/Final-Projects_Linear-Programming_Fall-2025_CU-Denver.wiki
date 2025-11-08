@@ -8,4 +8,4 @@ Contributors were:
 
 
 Projects were:
-INSERT LINKS TO YOUR PROJECT PAGE
+* [Maximum Flow Problem - Aidan Johnson and Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Maximum-Flow-Problem:-Aidan-Johnson-and-Sam-Harris)
