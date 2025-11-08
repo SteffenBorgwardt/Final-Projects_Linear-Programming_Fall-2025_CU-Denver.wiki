@@ -10,7 +10,7 @@ Sam Harris is a first-year PhD student at **University of Colorado Denver**. My 
 
 I completed my BA in Mathematics from Princeton University, where I focused on topological data analysis and Riemannian manifolds.  I completed my Masters in Mathematics at Montclair State University, where I wrote my Master's Thesis on [Inversion Numbers of Oriented Graphs](https://digitalcommons.montclair.edu/cgi/viewcontent.cgi?article=2527&context=etd).
 
-I'm currently working with Aidan Johnson on a project for Dr. Borgwardt's Linear Programming course.  We are looking at the Max Flow problem, including the dual Min Cut problem, its application to Menger's Theorem, and algorithms such as Ford-Fulkerson.
+[I'm currently working with Aidan Johnson on a project for Dr. Borgwardt's Linear Programming course](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Maximum-Flow-Problem:-Aidan-Johnson-and-Sam-Harris).  We are looking at the Max Flow problem, including the dual Min Cut problem, its application to Menger's Theorem, and algorithms such as Ford-Fulkerson.
 
 ---
 
