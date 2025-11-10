@@ -4,6 +4,7 @@ Contributors were:
 * [Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Sam-Harris)
 * [Aidan Johnson](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Aidan-Johnson)
 * [Matt Eimers](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Matt-Eimers)
+* [Keshav Vembar](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Keshav-Vembar)
 
 
 
