@@ -7,7 +7,7 @@ Contributors were:
 * [Keshav Vembar](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Keshav-Vembar)
 * [John Pflugh](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/John-Pflugh)
 * [Hunter Pearson](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Hunter-Pearson)
-
+* [Baihan Liu](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Baihan-Liu)
 
 
 Projects were:
