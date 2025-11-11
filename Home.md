@@ -13,3 +13,4 @@ Contributors were:
 Projects were:
 * [Maximum Flow Problem - Aidan Johnson and Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Maximum-Flow-Problem:-Aidan-Johnson-and-Sam-Harris)
 * [Minimum Spanning Tree ‐ Matt Eimers, Keshav Vembar, and Davyd](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Minimum-Spanning-Tree-%E2%80%90-Matt-Eimers,-Keshav-Vembar,-and-Davyd)
+* [H and V representations of Convex Polytopes - Hunter Pearson](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/H-and-V-representations-of-Convex-Polytopes-%E2%80%90-Hunter-Pearson)
