@@ -18,3 +18,4 @@ Projects were:
 * [Minimum Spanning Tree ‐ Matt Eimers, Keshav Vembar, and Davyd](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Minimum-Spanning-Tree-%E2%80%90-Matt-Eimers,-Keshav-Vembar,-and-Davyd)
 * [H and V Representations of Convex Polytopes - Hunter Pearson](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/H-and-V-representations-of-Convex-Polytopes-%E2%80%90-Hunter-Pearson)
 * [League of Legends ban–pick phase as an assignment min‑cost flow problem: Hanbyul (Han) Lee](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/League-of-Legends-ban%E2%80%93pick-phase-as-an-assignment-min%E2%80%91cost-flow-problem:-Hanbyul-(Han)-Lee)
+* [Integer Shipment Problem ‐ Mo and John](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Integer-Shipment-Problem-%E2%80%90-Mo-and-John)
