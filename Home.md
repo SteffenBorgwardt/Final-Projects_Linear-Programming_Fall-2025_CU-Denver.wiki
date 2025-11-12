@@ -21,4 +21,4 @@ Projects were:
 * [League of Legends ban–pick phase as an assignment min‑cost flow problem: Hanbyul (Han) Lee](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/League-of-Legends-ban%E2%80%93pick-phase-as-an-assignment-min%E2%80%91cost-flow-problem:-Hanbyul-(Han)-Lee)
 * [Integer Shipment Problem ‐ Mo and John](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Integer-Shipment-Problem-%E2%80%90-Mo-and-John)
 * [L1 (lasso) Regerssion](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/l1-regression-as-an-lp)
-* [Generalized Threshold Graph](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Independence-set-and-shifted-ordering)
+* [A Generalized Threshold Graph LP](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Independence-set-and-shifted-ordering)
