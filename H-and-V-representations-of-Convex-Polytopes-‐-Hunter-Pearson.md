@@ -1,1 +1,1 @@
-Dummy Page
+Author: [Hunter Pearson](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Hunter-Pearson)
