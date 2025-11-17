@@ -4,5 +4,5 @@ Hello. I'm Hanbyul (Han) Lee, a second-year Ph.D. student in Applied Mathematics
 
 ## Pages
 - Dr. Borgwardt's Linear Programming Project: 
--- Project Page:[League of Legends ban–pick phase as an assignment min‑cost flow problem](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/League-of-Legends-ban%E2%80%93pick-phase-as-an-assignment-min%E2%80%91cost-flow-problem%3A-Hanbyul-(Han)-Lee)
+    - Project Page:[League of Legends ban–pick phase as an assignment min‑cost flow problem](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/League-of-Legends-ban%E2%80%93pick-phase-as-an-assignment-min%E2%80%91cost-flow-problem%3A-Hanbyul-(Han)-Lee)
 - My GitHub Page: [https://github.com/otter275](https://github.com/otter275)
