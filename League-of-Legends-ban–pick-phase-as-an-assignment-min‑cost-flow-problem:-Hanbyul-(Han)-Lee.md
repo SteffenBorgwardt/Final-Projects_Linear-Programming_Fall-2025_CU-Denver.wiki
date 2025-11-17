@@ -1,6 +1,6 @@
-# Project Overview
+# Abstract
 
-I'm working on a project for Dr.Borgwardt's Linear Programming course that models the League of Legends ban–pick phase as an assignment/min‑cost flow problem. I represent roles and champions as a bipartite network with hard eligibility and global bans, maximize team utility via an LP whose integrality yields 0–1 selections, and interpret the dual node potentials as shadow prices. I implement a small Python solver to visualize the network, compute quick scan‑based upper/lower bounds, and study scalability as the champion pool grows. The report also outlines extensions to mixed‑integer ban optimization and a zero‑sum matrix‑game formulation of draft strategy.
+We model the League of Legends ban–pick phase as an assignment/min‑cost‑flow problem. Roles and champions form a bipartite network with hard eligibility and global bans. Utilities (base fit plus counter bonuses) map to costs −u. Solving the LP yields integral 0–1 lineups and interpretable dual shadow prices. A Python prototype visualizes the network, computes scan‑based bounds, studies scalability, and outlines extensions to MIP bans and zero‑sum matrix‑game drafting.
 
 ---
 Author: [Hanbyul (Han) Lee](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Hanbyul-(Han)-Lee) 
