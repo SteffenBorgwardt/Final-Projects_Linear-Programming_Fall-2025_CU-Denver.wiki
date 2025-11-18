@@ -5,6 +5,7 @@ We model the League of Legends (LoL) ban–pick phase as a bipartite assignment 
 
 ## Bibliography
 1. R. J. Vanderbei, *Linear Programming: Foundations and Extensions*, 5th ed., Springer, 2020.
-2. Riot Games, *League of Legends*, <https://www.leagueoflegends.com>, accessed Nov. 2025.
+2. S. Borgwardt, *MATH 5593: Linear Programming – Lecture Notes*, University of Colorado Denver, Fall 2025 (unpublished class notes).
+3. Riot Games, *League of Legends*, <https://www.leagueoflegends.com>, accessed Nov. 2025.
 
 
