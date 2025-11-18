@@ -23,7 +23,7 @@ This subfolder contains all materials related to the project, including:
 - **Presentation slides** summarizing the modeling ideas, the algorithm, and the
   main insights of the project.
 
-## Bibliography
+# Bibliography
 1. R. J. Vanderbei, *Linear Programming: Foundations and Extensions*, 5th ed., Springer, 2020.
 2. S. Borgwardt, *MATH 5593: Linear Programming – Lecture Notes*, University of Colorado Denver, Fall 2025 (unpublished class notes).
 3. Riot Games, *League of Legends*, <https://www.leagueoflegends.com>, accessed Nov. 2025.
