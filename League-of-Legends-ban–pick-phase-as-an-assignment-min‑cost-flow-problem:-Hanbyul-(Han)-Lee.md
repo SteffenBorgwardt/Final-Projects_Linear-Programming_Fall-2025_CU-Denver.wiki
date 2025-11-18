@@ -3,3 +3,8 @@
 # Abstract
 We model the League of Legends (LoL) ban–pick phase as a bipartite assignment / minimum-cost-flow problem between roles and champions. Eligibility and bans are encoded as edge deletions, and utilities (base fit plus counter value) are mapped to edge costs −u, so maximizing lineup value reduces to solving a min-cost-flow LP. The model yields integral 0–1 drafts, interpretable dual shadow prices, and supports sensitivity analysis. A Python prototype visualizes the network, explores scalability, and sketches extensions to MIP-based ban choices and zero-sum game-theoretic drafting.
 
+## Bibliography
+1. R. J. Vanderbei, *Linear Programming: Foundations and Extensions*, 5th ed., Springer, 2020.
+2. Riot Games, *League of Legends*, <https://www.leagueoflegends.com>, accessed Nov. 2025.
+
+
