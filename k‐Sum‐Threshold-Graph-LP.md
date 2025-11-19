@@ -1,6 +1,8 @@
-**Author**: -[[Baihan Liu]]
+**Author**: 
+-[[Baihan Liu]]
 
 **Summary**:
+
 In this project, we develop LP/MILP methods to address the following question: given a collection S of k-subsets of a vertex set, does there exist a simple graph G whose independent sets of size k are exactly S, where S is shifted (or “k-sum-threshold”) up to relabeling? 
 To begin, we analyze the independence question, using an integer formulation and its LP relaxation. We also show that working with the complement graph of G is equivalent. 
 
@@ -11,6 +13,7 @@ We formulate LP and MILP models for these structures. In particular, we set weig
 Finally,  we also mention two related polytopes: size-k independent sets are integer points in the intersection of the independence polytope with an affine hyperplane, and threshold graphs arise as extreme points of the degree-sequence polytope.
 
 **Bibliography**:
+
 [1] Baihan, & Lei Xue(Supervisor). Shifted Total Cut Complex. 2025. In preparation. 
 
 [2] Bayer, M., Denker, M., Milutinović, M. J., Rowlands, R., Sundaram, S., & Xue, L. (2025). Total cut complexes of graphs. Discrete & Computational Geometry, 73(2), 500-527. Retrieved from:  https://arxiv.org/abs/2209.13503.
