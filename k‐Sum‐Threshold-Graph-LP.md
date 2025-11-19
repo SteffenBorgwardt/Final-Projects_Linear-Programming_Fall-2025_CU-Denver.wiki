@@ -12,6 +12,13 @@ We formulate LP and MILP models for these structures. In particular, we set weig
 
 Finally,  we also mention two related polytopes: size-k independent sets are integer points in the intersection of the independence polytope with an affine hyperplane, and threshold graphs arise as extreme points of the degree-sequence polytope.
 
+**Repository subfolder and project files**:
+
+* Slides: Presentation Slides
+* Details_Slides: Detailed Slides
+* Code: AMPL Code
+
+
 **Bibliography**:
 
 [1] Baihan, & Lei Xue(Supervisor). Shifted Total Cut Complex. 2025. In preparation. 
