@@ -15,8 +15,8 @@ Finally,  we also mention two related polytopes: size-k independent sets are int
 **Repository subfolder and project files**:
 
 
-* Folder's Name: k-sum-threshold graph LP
-* Folder's link: 
+* Folder's Name: Generalized Threshold Graph LP
+* Folder's link: https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/blob/main/Generalized%20Threshold%20Graph%20LP/README
 * Slides: Presentation Slides
 * Details_Slides: Detailed Slides
 * Code: AMPL Code
