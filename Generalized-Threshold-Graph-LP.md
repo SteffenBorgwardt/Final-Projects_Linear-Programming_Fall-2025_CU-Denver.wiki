@@ -12,11 +12,13 @@ We formulate LP and MILP models for these structures. In particular, we set weig
 
 Finally,  we also mention two related polytopes: size-k independent sets are integer points in the intersection of the independence polytope with an affine hyperplane, and threshold graphs arise as extreme points of the degree-sequence polytope.
 
-**Repository subfolder and project files**:
+**Repository subfolder**:
 
-
+* Folder's repository: https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/blob/main/Generalized%20Threshold%20Graph%20LP/README
 * Folder's Name: Generalized Threshold Graph LP
-* Folder's link: https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/blob/main/Generalized%20Threshold%20Graph%20LP/README
+
+**and project files**:
+
 * Slides: Presentation Slides
 * Details_Slides: Detailed Slides
 * Code: AMPL Code
