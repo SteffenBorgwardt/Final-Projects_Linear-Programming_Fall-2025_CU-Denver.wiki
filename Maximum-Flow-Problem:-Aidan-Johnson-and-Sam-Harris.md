@@ -13,3 +13,8 @@ Although the maximum flow problem can be formulated and solved as a linear progr
 # Bibliography
 Kleinberg, J., & Tardos, É. (2005). *Network Flow I* [Lecture slides]. Princeton University. https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/07NetworkFlowI.pdf
 
+CP-Algorithms Contributors. (2014-2025). *Maximum flow – Ford-Fulkerson and Edmonds-Karp*. CP-Algorithms. https://cp-algorithms.com/graph/edmonds_karp.html
+
+Vanderbei, R. J. (n.d.). *Lecture 2: Linear programming and network flows* [Lecture notes]. Princeton University. https://vanderbei.princeton.edu/542/lectures/lec2.pdf
+
+
