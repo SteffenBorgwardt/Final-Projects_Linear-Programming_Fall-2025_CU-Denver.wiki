@@ -43,4 +43,6 @@ to ℝ.
 
 # Bibliography
 
+Kruskal, J. B. “On the Shortest Spanning Subtree of a Graph and the Traveling Salesman Problem.” Proceedings of the American Mathematical Society, vol. 7, no. 1, 1956, pp. 48-50. DOI: 10.1090/S0002-9939-1956-0078686-7. 
 
+Prim, R. C. “Shortest Connection Networks and Some Generalizations.” Bell System Technical Journal, vol. 36, no. 6, Nov. 1957, pp. 1389-1401. DOI: 10.1002/j.1538-7305.1957.tb01515.
