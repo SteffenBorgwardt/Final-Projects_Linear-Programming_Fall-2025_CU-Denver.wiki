@@ -8,6 +8,13 @@ We first preprocess and integrate six supplemental data tables, including freigh
 
 
 The model is solved using Gurobi with a time-limited optimization procedure. The resulting assignment identifies the optimal logistics configuration for each product group, balancing freight cost, warehouse utilization, and carrier feasibility. The final solution is exported into a structured Excel file summarizing the assigned warehouse, port, carrier, service level, plant cost, and transportation cost for each order. We conducted a sensitivity analysis by varying warehouse capacities $\pm 20\%$ and carrier freight rates $\pm 10\%$ to assess the optimal logistics plan, in conjunction with duality theory.This approach demonstrates how linear and mixed-integer programming techniques can be applied to real industrial logistics datasets to derive cost-efficient and capacity-feasible shipment strategies while maintaining operational realism.
+## Files
+PPT for Presentation
+
+Data set
+
+Python Code
+
 # Bibliography
 [1]https://www.mathworks.com/products/connections/product_detail/gurobi-optimizer.html
 [2]https://brunel.figshare.com/articles/dataset/Supply_Chain_Logistics_Problem_Dataset/7558679
