@@ -23,4 +23,4 @@ Projects were:
 * [Integer Shipment Problem ‐ Mo and John](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Integer-Shipment-Problem-%E2%80%90-Mo-and-John)
 * [L1 (lasso) Regression](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/l1-regression-as-an-lp)
 * [Generalized Threshold Graph LP](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Generalized-Threshold-Graph-LP)
-*[Min-Warehouse-Cost_Yawen](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Min-Warehouse-Cost_Yawen)
+* [Min-Warehouse-Cost_Yawen](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Min-Warehouse-Cost_Yawen)
