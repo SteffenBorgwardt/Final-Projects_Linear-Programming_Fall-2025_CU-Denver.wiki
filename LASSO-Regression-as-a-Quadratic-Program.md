@@ -74,7 +74,13 @@ LASSO is a great option for this kind of situation as it will, by design, drag a
 
 # Repository Navigation
 
-TODO
+The project directory can be found in the root of this repository under the name `l1-regression-as-an-lp`. [Link here](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/l1-regression-as-an-lp)
+
+The project directory will contain the following sub-directories:
+- `data/`: This simply contains the data file we will be using for this project.
+- `src/`: Contains all source code, both Python and AMPL.
+- `slides/`: All files relevant to creation of the presentation slides. 
+- `misc/`: For any additional notes of relevant files that have no other home. 
 
 # Bibliography
 
