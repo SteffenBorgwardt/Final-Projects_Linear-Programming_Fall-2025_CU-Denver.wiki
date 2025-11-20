@@ -4,6 +4,7 @@
 **Summary**:
 
 In this project, we develop LP/MILP methods to address the following question: given a collection S of k-subsets of a vertex set, does there exist a simple graph G whose independent sets of size k are exactly S, where S is shifted (or “k-sum-threshold”) up to relabeling? 
+
 To begin, we analyze the independence question, using an integer formulation and its LP relaxation. We also show that working with the complement graph of G is equivalent. 
 
 Next, we prove that being shifted up to relabeling is equivalent to the existence of a vertex weight function and a threshold such that S consists precisely of the k-subsets whose total weight is at most that threshold. This motivates us to define a generalized threshold graph, named k-sum-threshold graphs. When k=2, 2-sum-threshold graphs are classical threshold graphs. Threshold and k-sum-threshold graphs are of interest because they satisfy useful structural properties, such as iterative constructions.
