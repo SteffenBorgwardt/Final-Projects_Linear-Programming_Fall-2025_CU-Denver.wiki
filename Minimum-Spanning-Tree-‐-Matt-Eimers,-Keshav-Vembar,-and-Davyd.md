@@ -1,5 +1,5 @@
 # Authors
-A project by [Matt Eimers](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Matt-Eimers) and [Keshav Vembar](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Keshav-Vembar) and Davyd.  Our project files can be found at the following link [here.](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Minimum%20Spanning%20Tree%20-%20Matt%2C%20Keshav%20and%20Davyd)
+This project was completed by [Matt Eimers](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Matt-Eimers) and [Keshav Vembar](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Keshav-Vembar) and Davyd.  Our project files can be found at the following link [here.](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Minimum%20Spanning%20Tree%20-%20Matt%2C%20Keshav%20and%20Davyd)
 
 # Abstract
 **Matt's Section**
@@ -20,12 +20,14 @@ In addition to the integer linear program for calculating the MST, there is a we
 use standard graph-theoretic methods to iteratively construct one. In this project, we will also take a 
 look at two of the most popular algorithms for constructing an MST, known as Prim’s Algorithm and 
 Kruskal’s Algorithm.
+
  Prim’s algorithm utilizes a greedy method to constructing the MST where edges are added one-by
 one onto one connected component. Meanwhile, Kruskal’s algorithm leverages a similarly greedy, but 
 explicit approach to constructing nodes. Edges are also added one-by-one in a greedy manner, but 
 allowing multiple separate connected components as they merge into one large spanning tree while 
 avoiding cycles. We will walk through an example execution of each algorithm on a graph, as well have 
 an informal discussion on its correctness, time complexity, and performance on sparse/dense graphs.
+
  We will compare their execution to that of the Linear Program discussed earlier. At each step of 
 the process, Prim’s and Kruskal’s intermediate steps are not necessarily in the feasible space for an 
 execution of the ILP, yet still arrive at the optimal tree. Namely, the algorithms do not start at a 
@@ -33,6 +35,7 @@ spanning tree and optimize their way to the MST, but iteratively construct the t
 subtours. Combined with the fact that the MST is an optimal integral solution, this indicates that the 
 problem is an “easy” integer linear program that allows for an LP relaxation while still making its way 
 to a solution.
+
  Overall this exploration demonstrates how the solving of a minimum spanning tree using graph 
 theoretic methods highlight the strict constraints in the linear program. It also demonstrates how 
 certain linear program architectures allow for relaxations beyond a simple domain relaxation from ℤ 
