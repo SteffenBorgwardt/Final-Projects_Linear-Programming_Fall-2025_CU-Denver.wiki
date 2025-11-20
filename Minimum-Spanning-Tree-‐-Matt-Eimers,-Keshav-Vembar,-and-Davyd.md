@@ -3,6 +3,7 @@ A project by [Matt Eimers](https://github.com/SteffenBorgwardt/Final-Projects_Li
 
 # Abstract
 **Matt's Section**
+
 This project investigates at the minimum spanning tree (MST) problem and its role as a building block for more advanced optimization algorithms with a particular focus on its connection to the Traveling Salesman Problem (TSP). A minimum spanning tree of weighted connected graphs is a subgraph that connects all vertices with no cycles and with the smallest possible total edge weight. MSTs occur in applications such as network design, clustering, and infrastructure planning. They provide a clean setting in which to see ideas from which optimization and integer linear programming work.
 
 We begin with the MST problem as a integer linear program. Writing MST as a integer linear program makes the underlying structure of the problem explicit. The objective of it to minimize total edge cost while the constraints make it so that the chosen edges form a spanning non cycling subgraph. We then explain what each part of the formulation means and explain why it correctly models MSTs. Then briefly discuss how this connects to a more graphical example for the class.
@@ -12,6 +13,30 @@ Next we then work through a small example with five to six nodes. Using this gra
 Finally we connect MSTs to a approximation algorithms for TSP by implementing and demonstrating Christofides algorithm. Christofides algorithm first builds an MST then augments it using a minimum weight perfect matching on the odd degree vertices and finally shortcuts repeated visits to produce a Hamiltonian tour. We wont go into too much detail regarding the process in which it is solved but just running the algorithm to solve a TSP with at least 100 cities. We also outline why Christofides algorithm is guaranteed to produce a tour whose cost is at most 1.5 times the optimal solution cost. Emphasizing how the MST is very useful for Christofides algorithm in getting a TSP solution.
 
 Overall this project highlight how a minimum spanning tree can be viewed from multiple perspectives. As the solution of a integer linear program, as the output of classical graph algorithms, and as a key ingredient in designing good approximation algorithms for harder optimization problems.
+
+**Keshav's Section**
+
+In addition to the integer linear program for calculating the MST, there is a wealth of algorithms that 
+use standard graph-theoretic methods to iteratively construct one. In this project, we will also take a 
+look at two of the most popular algorithms for constructing an MST, known as Prim’s Algorithm and 
+Kruskal’s Algorithm.
+ Prim’s algorithm utilizes a greedy method to constructing the MST where edges are added one-by
+one onto one connected component. Meanwhile, Kruskal’s algorithm leverages a similarly greedy, but 
+explicit approach to constructing nodes. Edges are also added one-by-one in a greedy manner, but 
+allowing multiple separate connected components as they merge into one large spanning tree while 
+avoiding cycles. We will walk through an example execution of each algorithm on a graph, as well have 
+an informal discussion on its correctness, time complexity, and performance on sparse/dense graphs.
+ We will compare their execution to that of the Linear Program discussed earlier. At each step of 
+the process, Prim’s and Kruskal’s intermediate steps are not necessarily in the feasible space for an 
+execution of the ILP, yet still arrive at the optimal tree. Namely, the algorithms do not start at a 
+spanning tree and optimize their way to the MST, but iteratively construct the tree while avoiding 
+subtours. Combined with the fact that the MST is an optimal integral solution, this indicates that the 
+problem is an “easy” integer linear program that allows for an LP relaxation while still making its way 
+to a solution.
+ Overall this exploration demonstrates how the solving of a minimum spanning tree using graph 
+theoretic methods highlight the strict constraints in the linear program. It also demonstrates how 
+certain linear program architectures allow for relaxations beyond a simple domain relaxation from ℤ 
+to ℝ.
 
 # Bibliography
 
