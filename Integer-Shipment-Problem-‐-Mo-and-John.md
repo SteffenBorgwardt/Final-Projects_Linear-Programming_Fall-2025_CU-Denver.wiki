@@ -21,5 +21,5 @@ For each data set, we obtain solutions for a month of consecutive shifts for dif
 
 ### Bibliography
 
-Yager, Ronald R. 1997. “On the Analytic Representation of the Leximin Ordering and Its Application to Flexible Constraint Propagation.” European Journal of Operational Research 102 (1): 176–92. https://doi.org/10.1016/s0377-2217(96)00217-2.
+Yager, Ronald R. 1997. “On the Analytic Representation of the Leximin Ordering and Its Application to Flexible Constraint Propagation.” European Journal of Operational Research 102 (1): 176–92. [https://doi.org/10.1016/s0377-2217(96)00217-2](https://doi.org/10.1016/s0377-2217(96)00217-2).
 ‌
