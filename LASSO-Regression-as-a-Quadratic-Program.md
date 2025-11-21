@@ -84,4 +84,8 @@ The project directory will contain the following sub-directories:
 
 # Bibliography
 
-TODO
+Author(s). Date. Title. Edition. Place of publication: publisher. Extent. Notes.
+
+1. Vanderbei. 2020. "Linear Programming Foundations and Extensions. 5th Edition". Pages 191-195. 
+
+2. Hao Wu. (year unknown). "BIOS731: Advanced Statistical Computing: Linear Programming III [Lecture Notes]". [Link](https://www.haowulab.org/teaching/statcomp/statcomp.html)
