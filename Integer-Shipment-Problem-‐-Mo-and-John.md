@@ -19,6 +19,9 @@ We model a month of shifts for a given data set by solving the integer program f
 
 For each data set, we obtain solutions for a month of consecutive shifts for different numbers of available trucks. The different available truck amounts we obtain solutions for in a data set is based off a recursive process where for a given number of trucks, we determine if truck availability is a bottleneck during any shift in the month, and solve for one additional available truck if so. We solve, analyze, and plot data for our real-world data set. Statistical analysis as well as known and possible sources of error are enumerated. We provide our additional data sets to illustrate key features of the model.
 
+- [LP_Project.py](https://github.com/user-attachments/files/23756948/LP_Project.py)
+- [AMPL.zip](https://github.com/user-attachments/files/23757009/AMPL.zip)
+
 ### Bibliography
 
 Yager, Ronald R. 1997. “On the Analytic Representation of the Leximin Ordering and Its Application to Flexible Constraint Propagation.” European Journal of Operational Research 102 (1): 176–92. [https://doi.org/10.1016/s0377-2217(96)00217-2](https://doi.org/10.1016/s0377-2217(96)00217-2).
