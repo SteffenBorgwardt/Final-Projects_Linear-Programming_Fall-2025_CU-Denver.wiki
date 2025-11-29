@@ -35,7 +35,7 @@ The penalty scalar dictates to what degree large coefficients are penalized and 
 
 ## LASSO as a quadratic program (QP)
 
-Before we convert from statistical notation, it is worth pointing out that the goal of regression we are discussing is minimizing the "root sum of squares". We have a square in what would be the objective function, so in reality we will be building this as a "quadratic program", or QP for short.
+Before we convert from statistical notation, it is worth pointing out that the goal of regression we are discussing is minimizing the "residual sum of squares". We have a square in what would be the objective function, so in reality we will be building this as a "quadratic program", or QP for short.
 
 As for the conversion, there are some modifications that must be made. For starters, the objective function of this QP is simply the RSS portion from above. The penalty portion becomes the constraint, with some handling for the absolute value as it is not a valid operation for linear programs.
 
