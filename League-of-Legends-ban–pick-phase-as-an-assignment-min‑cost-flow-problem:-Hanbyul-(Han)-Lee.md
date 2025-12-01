@@ -1,7 +1,9 @@
 # Author: [Hanbyul (Han) Lee](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Hanbyul-(Han)-Lee) 
 
 # Abstract
-We model the League of Legends (LoL) ban–pick phase as a bipartite assignment / minimum-cost-flow problem between roles and champions. Eligibility and bans are encoded as edge deletions, and utilities (base fit plus counter value) are mapped to edge costs −u, so maximizing lineup value reduces to solving a min-cost-flow LP. The model yields integral 0–1 drafts and supports sensitivity analysis. A Python prototype visualizes the network, explores scalability, and sketches extensions to MIP-based ban choices and zero-sum game-theoretic drafting.
+
+We model the single-team League of Legends (LoL) ban–pick phase as a structured minimum‑cost‑flow / assignment problem between roles and champions on a layered network. Eligibility and bans appear as deletions of role–champion arcs, and utilities \(u_{r,c}\) are mapped to edge costs \(-u_{r,c}\), so that solving a min‑cost‑flow linear program yields an integral 0–1 lineup with one eligible champion per role and no duplicate champions. On a toy two‑role instance we compute the value function and perform a parametric “buff” analysis, showing how the piecewise‑linear optimal cost captures the threshold at which the optimal draft swaps champions. A Python implementation builds and solves the model, visualizes the network and sensitivity plots, and provides a foundation for future extensions toward two‑team, game‑theoretic drafting models.
+
 
 # Repository subfolder and project files
 
