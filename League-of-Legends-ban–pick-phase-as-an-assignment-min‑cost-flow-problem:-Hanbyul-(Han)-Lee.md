@@ -21,7 +21,7 @@ This subfolder currently contains the main project artifacts:
     – Python implementation of the min‑cost‑flow / assignment model, the toy
       instance, and the parametric buff analysis that generates the figures below.
 
-- **Presentation slides**  
+- **Slides**  
   - `LoL_BanPick_MinCostFlow_extendedSlides.pdf`  
     – Full 17‑slide deck with detailed model formulation, value‑function analysis,
       and pseudo‑code.  
