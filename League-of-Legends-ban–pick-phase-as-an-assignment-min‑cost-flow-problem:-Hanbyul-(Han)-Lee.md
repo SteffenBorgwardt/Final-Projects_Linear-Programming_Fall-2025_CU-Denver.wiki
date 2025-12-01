@@ -9,32 +9,38 @@ We model the single-team League of Legends (LoL) ban–pick phase as a structure
 
 All files for my project are located in the subfolder
 
-`Final-Projects_Linear-Programming_Fall-2025_CU-Denver/League-of-Legends-ban–pick-phase-as-an-assignment-min–cost-flow-problem: Hanbyul-(Han)-Lee`
+`Final-Projects_Linear-Programming_Fall-2025_CU-Denver/League-of-Legends-ban–pick-phase-as-an-assignment-min–cost-flow-problem: Hanbyul-(Han)-Lee/project_materials`
 
-of the course GitHub repository:
-https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/League-of-Legends-ban%E2%80%93pick-phase-as-an-assignment-min%E2%80%91cost-flow-problem%3A-Hanbyul-(Han)-Lee
+of the course GitHub repository:  
+https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/League-of-Legends-ban%E2%80%93pick-phase-as-an-assignment-min%E2%80%91cost-flow-problem%3A-Hanbyul-(Han)-Lee/project_materials
 
 This subfolder currently contains the main project artifacts:
 
 - **Jupyter notebook**  
   - `lol_banpick_mincostflow_parametric.ipynb`  
     – Python implementation of the min‑cost‑flow / assignment model, the toy
-      instance, and the parametric buff analysis that generates the figures below.
+      two‑role instance, and the parametric buff analysis that generates the
+      plots below.
 
 - **Slides**  
   - `LoL_BanPick_MinCostFlow_extendedSlides.pdf`  
-    – Full 17‑slide deck with detailed model formulation, value‑function analysis,
-      and pseudo‑code.  
+    – Full 17‑slide deck with detailed model formulation, value‑function
+      analysis, and pseudo‑code.  
   - `LoL_BanPick_MinCostFlow_talk10min.pdf`  
     – Condensed 7‑slide version used for a 10‑minute project presentation.
 
 - **Plots and figures (PNG)**  
-  - Optimal total utility vs. buff level θ for the toy instance.  
-  - Usage of the buffed champion vs. buff level θ.  
-  - Role–champion heatmap showing how the lineup swaps roles as θ increases.
+  - `01.optimal_utility_vs_buff_level.png`  
+    – Optimal total utility as a function of the buff level \(\theta\).  
+  - `02.topA_usage_vs_theta.png`  
+    – Indicator of whether the buffed TOP–A champion is used at each
+      buff level.  
+  - `03.lineup_role_swap_heatmap.png`  
+    – Role–champion heatmap showing how the lineup swaps champions as
+      \(\theta\) increases.
 
-Together, these files document the model, the numerical experiments, and the slides used
-to present the project.
+Together, these files document the model, the numerical experiments,
+and the slides used to present the project.
 
 
 # Bibliography
