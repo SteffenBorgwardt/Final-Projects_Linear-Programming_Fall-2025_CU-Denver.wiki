@@ -16,5 +16,6 @@ Data set
 Python Code
 
 # Bibliography
-[1]https://www.mathworks.com/products/connections/product_detail/gurobi-optimizer.html
+[1]https://www.sciencedirect.com/science/article/pii/S0360835220303442?via%3Dihub#f0010
 [2]https://brunel.figshare.com/articles/dataset/Supply_Chain_Logistics_Problem_Dataset/7558679
+[3]https://www.mathworks.com/products/connections/product_detail/gurobi-optimizer.html
