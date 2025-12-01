@@ -2,7 +2,7 @@
 
 # Abstract
 
-We model the single-team League of Legends (LoL) ban–pick phase as a structured minimum‑cost‑flow / assignment problem between roles and champions on a layered network. Eligibility and bans appear as deletions of role–champion arcs, and utilities \(u_{r,c}\) are mapped to edge costs \(-u_{r,c}\), so that solving a min‑cost‑flow linear program yields an integral 0–1 lineup with one eligible champion per role and no duplicate champions. On a toy two‑role instance we compute the value function and perform a parametric "buff" analysis, showing how the piecewise‑linear optimal cost captures the threshold at which the optimal draft swaps champions. A Python implementation builds and solves the model, visualizes the network and sensitivity plots, and provides a foundation for future extensions toward two‑team, game‑theoretic drafting models.
+We model the single-team League of Legends (LoL) ban–pick phase as a structured minimum‑cost‑flow problem between roles and champions on a layered network. Eligibility and bans appear as deletions of role–champion arcs, and utilities \(u_{r,c}\) are mapped to edge costs \(-u_{r,c}\), so that solving a min‑cost‑flow linear program yields an integral 0–1 lineup with one eligible champion per role and no duplicate champions. On a toy two‑role instance we compute the value function and perform a parametric "buff" analysis, showing how the piecewise‑linear optimal cost captures the threshold at which the optimal draft swaps champions. A Python implementation builds and solves the model, visualizes the network and sensitivity plots, and provides a foundation for future extensions toward two‑team, game‑theoretic drafting models.
 
 
 # Repository subfolder and project files
