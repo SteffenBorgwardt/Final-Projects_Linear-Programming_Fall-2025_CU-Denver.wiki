@@ -8,4 +8,4 @@ We're creating an optimal shipping schedule for a company shipping petroleum fro
 
 We use an equivalent single-objective formulation to a lexicographic multi-objective approach to prioritize maximizing total shipping capacity in a given shift, and as a secondary objective to minimize the distance travelled by the company's trucks during the shift.
 
-Our project page is [Integer Shipment Problem](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Integer-Shipment-Problem-%E2%80%90-Mo-and-John)
+Our project page is [Fleet Optimization Problem](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Integer-Shipment-Problem-%E2%80%90-Mo-and-John)
