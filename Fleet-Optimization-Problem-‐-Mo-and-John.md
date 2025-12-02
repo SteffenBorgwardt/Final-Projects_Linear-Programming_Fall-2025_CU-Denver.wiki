@@ -5,11 +5,9 @@ Contributors to this project were Mo Hessien and John Pflugh. Links to the perso
 - [John Pflugh](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/John-Pflugh)
 - [Mo Hessien](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Mo-Hessien)
 
-The repository that contains our project files is linked below. This includes AMPL model files, AMPL data files, and Python code to automate the solving process.
+The repository that contains our project files is linked below. This includes AMPL model files, AMPL data files, and Python code to automate the solving process, as well as our project slides.
 
-- Add project repository
-- [model.py](https://github.com/user-attachments/files/23870468/model.py)
-- [AMPL Files.zip](https://github.com/user-attachments/files/23870469/AMPL.Files.zip)
+- [Fleet Optimization Problem Directory](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Fleet%20Optimization%20Problem%20-%20Mo%20%26%20John)
 
 ### Abstract
 
@@ -17,9 +15,8 @@ This project focuses on solving a real operational challenge faced by Mo's first
 
 Our example petroleum company has a certain capacity of each product at each depot, and all trucks together in a shift cannot remove more of a given product from a depot than this capacity. A similar limit exists for each station, as our company cannot ship more of a given product to a station over all trucks in a shift than that station has capacity to hold. Station capacity limits represent a sum of actual physical station capacity and the amount of the product a station is able to sell during the shift - the station-product demand. Each truck can make multiple trips, but all trips, including loading time at depots and unloading time at stations, must be completed within the 12-hour shift length. Each truck, which has a certain capacity for each of the products must be fully filled for each trip due to safety concerns. Multiple products may be carried by a truck at once - trucks have separate compartments for different products, so at a depot when beginning a trip a truck must fully fill each compartment with the appropriate product. A truck cannot fill a compartment designated for one product with a different product, as this can degrade product quality and integrity.
 
-We model a month of shifts for a given data set by solving the integer program for each shift consecutively, and updating relevant data between shifts. Especially, we show that our model can account for varying station-product demand within a month.
-
-For each data set, we obtain solutions for a month of consecutive shifts for different numbers of available trucks. The different available truck amounts we obtain solutions for in a data set is based off a recursive process where for a given number of trucks, we determine if truck availability is a bottleneck during any shift in the month, and solve for one additional available truck if so. We solve, analyze, and plot data for our real-world data set. Statistical analysis as well as known and possible sources of error are enumerated. We provide our additional data sets to illustrate key features of the model.
+We model a month of shifts for a given data set by solving the integer program for each shift consecutively, and updating relevant data between shifts.
+We obtain solutions for a month of consecutive shifts for different numbers of available trucks. We solve, analyze, and plot data for our data set. Known and possible sources of error are enumerated.
 
 ### Bibliography
 
