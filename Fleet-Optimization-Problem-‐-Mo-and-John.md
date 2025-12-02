@@ -8,6 +8,8 @@ Contributors to this project were Mo Hessien and John Pflugh. Links to the perso
 The repository that contains our project files is linked below. This includes AMPL model files, AMPL data files, and Python code to automate the solving process.
 
 - Add project repository
+- [model.py](https://github.com/user-attachments/files/23870468/model.py)
+- [AMPL Files.zip](https://github.com/user-attachments/files/23870469/AMPL.Files.zip)
 
 ### Abstract
 
@@ -19,10 +21,9 @@ We model a month of shifts for a given data set by solving the integer program f
 
 For each data set, we obtain solutions for a month of consecutive shifts for different numbers of available trucks. The different available truck amounts we obtain solutions for in a data set is based off a recursive process where for a given number of trucks, we determine if truck availability is a bottleneck during any shift in the month, and solve for one additional available truck if so. We solve, analyze, and plot data for our real-world data set. Statistical analysis as well as known and possible sources of error are enumerated. We provide our additional data sets to illustrate key features of the model.
 
-- [model.py](https://github.com/user-attachments/files/23870468/model.py)
-- [AMPL Files.zip](https://github.com/user-attachments/files/23870469/AMPL.Files.zip)
-
 ### Bibliography
 
-Yager, Ronald R. 1997. “On the Analytic Representation of the Leximin Ordering and Its Application to Flexible Constraint Propagation.” European Journal of Operational Research 102 (1): 176–92. [https://doi.org/10.1016/s0377-2217(96)00217-2](https://doi.org/10.1016/s0377-2217(96)00217-2).
+Sherali, H. D., and A. L. Soyster. 1983. “Preemptive and Nonpreemptive Multi-Objective Programming: Relationship and Counterexamples.” Journal of Optimization Theory and Applications 39 (2): 173–86. https://doi.org/10.1007/bf00934527.
+
+Yager, Ronald R. 1997. “On the Analytic Representation of the Leximin Ordering and Its Application to Flexible Constraint Propagation.” European Journal of Operational Research 102 (1): 176–92. https://doi.org/10.1016/s0377-2217(96)00217-2.
 ‌
