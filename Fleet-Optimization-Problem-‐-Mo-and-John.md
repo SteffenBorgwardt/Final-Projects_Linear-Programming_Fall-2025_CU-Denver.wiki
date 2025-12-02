@@ -19,8 +19,8 @@ We model a month of shifts for a given data set by solving the integer program f
 
 For each data set, we obtain solutions for a month of consecutive shifts for different numbers of available trucks. The different available truck amounts we obtain solutions for in a data set is based off a recursive process where for a given number of trucks, we determine if truck availability is a bottleneck during any shift in the month, and solve for one additional available truck if so. We solve, analyze, and plot data for our real-world data set. Statistical analysis as well as known and possible sources of error are enumerated. We provide our additional data sets to illustrate key features of the model.
 
-- [LP_Project.py](https://github.com/user-attachments/files/23756948/LP_Project.py)
-- [AMPL.zip](https://github.com/user-attachments/files/23757009/AMPL.zip)
+- [model.py](https://github.com/user-attachments/files/23870468/model.py)
+- [AMPL Files.zip](https://github.com/user-attachments/files/23870469/AMPL.Files.zip)
 
 ### Bibliography
 
