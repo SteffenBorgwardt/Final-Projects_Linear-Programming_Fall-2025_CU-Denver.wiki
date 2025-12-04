@@ -5,6 +5,6 @@ M.S. in Business Analytics, University of Colorado Denver
 M.S. in Statistics  
 B.S. in Supply Chain Management  
 ## Project Overview
-This project optimizes a logistics plan whose total cost includes inventory holding and transportation. We manage 9,216 customer orders, each containing a single product type, and decide how to allocate and store them across 19 warehouses (“plants”). The objective is to assign orders to warehouses to minimize total cost = inventory cost + transportation cost, subject to operational constraints (e.g., warehouse capacities and feasible shipping).
+This project optimizes a logistics plan whose total cost includes inventory holding and transportation. We manage 9,216 customer orders, each containing a single product type, and decide how to allocate and store them across 15 warehouses (“plants”). The objective is to assign orders to warehouses to minimize total cost = inventory cost + transportation cost, subject to operational constraints (e.g., warehouse capacities and feasible shipping).
  
 - My project Page https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Minimum%20Warehouse%20and%20Transportation%20Cost-Yawen
