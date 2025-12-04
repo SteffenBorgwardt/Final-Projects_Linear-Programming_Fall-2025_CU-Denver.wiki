@@ -17,4 +17,10 @@ CP-Algorithms Contributors. (2014-2025). *Maximum flow – Ford-Fulkerson and Ed
 
 Vanderbei, R. J. (n.d.). *Lecture 2: Linear programming and network flows* [Lecture notes]. Princeton University. https://vanderbei.princeton.edu/542/lectures/lec2.pdf
 
+Schwartz, R. (2022). Applications of max flow min cut [Lecture notes]. Brown University. https://www.math.brown.edu/~reschwar/M1230/maxflow.pdf
+
+West, D. B. (2001). Introduction to Graph Theory (2nd ed.). Prentice Hall. See Chapter 4.3.
+
+
+
 
