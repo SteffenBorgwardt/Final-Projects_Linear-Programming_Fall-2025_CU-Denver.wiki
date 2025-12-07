@@ -41,6 +41,14 @@ theoretic methods highlight the strict constraints in the linear program. It als
 certain linear program architectures allow for relaxations beyond a simple domain relaxation from ℤ 
 to ℝ.
 
+**Davyd's Section**
+
+Some applications do not require all nodes in a graph to be included. The Prize-Collecting Steiner Tree (PCST) extends the MST and Steiner Tree formulations by assigning each vertex a prize and selecting a connected subgraph that maximizes total prize minus total edge cost. Unlike MSTs, PCST does not require all nodes to be present, and unlike Steiner Trees, there is no fixed set of terminal nodes. This allows the solution to include only nodes whose prizes justify their cost.
+
+PCST is NP-hard, so standard greedy MST algorithms do not apply. Approximation approaches such as the Goemans–Williamson primal–dual algorithm and its Fast-PCST variant are commonly used. These methods build solutions by growing regions around nodes and merging them when edges become tight, followed by a pruning step to remove unnecessary nodes.
+
+In biological networks, nodes often represent genes or proteins, and edges represent functional relationships. Assigning each node a score based on experimental or statistical evidence allows PCST to identify connected subsets of high-scoring nodes. Methods for active module identification, such as the DOMINO algorithm, apply clustering followed by PCST to extract modules that summarize the relevant signal while maintaining connectivity.
+
 # Bibliography
 
 Kruskal, J. B. “On the Shortest Spanning Subtree of a Graph and the Traveling Salesman Problem.” Proceedings of the American Mathematical Society, vol. 7, no. 1, 1956, pp. 48-50. DOI: 10.1090/S0002-9939-1956-0078686-7. 
@@ -48,3 +56,9 @@ Kruskal, J. B. “On the Shortest Spanning Subtree of a Graph and the Traveling 
 Prim, R. C. “Shortest Connection Networks and Some Generalizations.” Bell System Technical Journal, vol. 36, no. 6, Nov. 1957, pp. 1389-1401. DOI: 10.1002/j.1538-7305.1957.tb01515.
 
 Krymgand, Alon. “The Christofides Algorithm.” Approximating the Metric TSP Problem: An Introduction to Combinatorial Optimization, 20 May 2023, [https://alon.kr/posts/christofides](https://alon.kr/posts/christofides)
+
+Minkoff, M. The Prize Collecting Steiner Tree Problem. Master’s thesis, Massachusetts Institute of Technology, Department of Electrical Engineering and Computer Science, 2000.
+
+Barabási, A.-L., Gulbahce, N., & Loscalzo, J. “Network medicine: a network-based approach to human disease.” Nature Reviews Genetics, vol. 12, no. 1, 2011, pp. 56–68. doi:10.1038/nrg2918.
+
+Levi, H., Elkon, R., & Shamir, R. “DOMINO: a network-based active module identification algorithm with reduced rate of false calls.” Molecular Systems Biology, vol. 17, 2021, MSB20209593. doi:10.15252/msb.20209593.
