@@ -13,7 +13,7 @@ Contributors were:
 * [Mo Hessien](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Mo-Hessien)
 * [Kevin Ruiz](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Kevin-Ruiz)
 * [Yawen Huang](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Yawen-Huang)
-* [Davyd Sadovskyy] (https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Davyd-Sadovskyy)
+* [Davyd Sadovskyy](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Davyd-Sadovskyy)
 
 
 Projects were:
