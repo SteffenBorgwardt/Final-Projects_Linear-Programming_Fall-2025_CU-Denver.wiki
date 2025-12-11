@@ -15,6 +15,7 @@ Contributors were:
 * [Yawen Huang](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Yawen-Huang)
 * [Davyd Sadovskyy](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Davyd-Sadovskyy)
 * [Noura Allugmani](./Noura%20Allugmani)
+* [Raina Burton](./Raina%20Burton)
 
 
 Projects were:
