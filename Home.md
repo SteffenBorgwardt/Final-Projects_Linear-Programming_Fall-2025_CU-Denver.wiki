@@ -14,6 +14,7 @@ Contributors were:
 * [Kevin Ruiz](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Kevin-Ruiz)
 * [Yawen Huang](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Yawen-Huang)
 * [Davyd Sadovskyy](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Davyd-Sadovskyy)
+* [Noura Allugmani](./Noura%20Allugmani)
 
 
 Projects were:
@@ -25,3 +26,4 @@ Projects were:
 * [L1 (lasso) Regression](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/LASSO-Regression-as-a-Quadratic-Program)
 * [Generalized Threshold Graph LP](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Generalized-Threshold-Graph-LP)
 * [Minimum Warehouse and Transportation Cost_Yawen](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Minimum-Warehouse-and-Transportation-Cost%E2%80%90Yawen)
+* [Dynamic Programming](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/wiki/Dynamic-Programming:-Raina-and-Noura.)
