@@ -1,6 +1,4 @@
 
-## Dynamic Programming Project
-
 ## Authors
 This project was developed by [Raina Burton](./Raina%20Burton) and [Noura Allugmani](./Noura%20Allugmani) as part of the final project for Linear Programming.
 
