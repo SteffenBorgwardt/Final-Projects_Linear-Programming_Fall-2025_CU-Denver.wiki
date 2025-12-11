@@ -18,7 +18,7 @@ Dynamic programming is effective in reducing the task-completion time of the kna
 Overall, this project is an introduction to the theory of dynamic programming. We studied complexity classes, and specifically, the complexities of the TSP and Knapsack problems via brute force and via Dynamic Programming, and we wrote a dynamic program for the Knapsack problem in Python.
 
 ## Materials
-📁 [[Project Folder](link-to-folder)](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Dynamic%20Programming%20-%20Rina%20and%20Noura)
+📁 [Dynamic Programming](https://github.com/SteffenBorgwardt/Final-Projects_Linear-Programming_Fall-2025_CU-Denver/tree/main/Dynamic%20Programming%20-%20Rina%20and%20Noura)
 
 ## Bibiography
 1. Binu Ayyappan and Santhoshkumar Gopalan. *A performance and power characterization study of memoization and tabulation methods in graph neural networks by assessing dynamic programming workloads.*  
