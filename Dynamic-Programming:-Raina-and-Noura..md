@@ -2,7 +2,7 @@
 ## Dynamic Programming Project
 
 ## Authors
-This project was developed by [Raina Burton](./Raina%20Burton) and [./Noura%20Allugmani](Noura-Allugmani) as part of the final project for Linear Programming.
+This project was developed by [Raina Burton](./Raina%20Burton) and [Noura Allugmani](./Noura%20Allugmani) as part of the final project for Linear Programming.
 
 ## Abstract
 Integer programs are significantly more difficult to solve than linear programs. Linear programming is solvable in polynomial time, whereas integer programming is NP-hard and can require exponential time in the worst case. Unfortunately, many of the most interesting optimization problems fall into the second category. For example, using a brute force method to find the optimal solution to a Knapsack Problem, it would take approximately $O\left(n 2^n\right)$ time to calculate the weight and value of each subset of items. There exist approximation algorithms, such as the greedy and 2-approximation algorithms, which can significantly reduce time, but they sacrifice certainty. We examine Dynamic Programming, an algorithmic technique that is as correct as brute force but but takes much less time.
